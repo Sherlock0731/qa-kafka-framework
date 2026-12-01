@@ -1,9 +1,0 @@
-=== Test Execution Info ===
-
-Test Class:   tests.performance.PerformanceTests
-Test Method:  testEndToEndLatency
-Display Name: TC-034: End-to-end latency measurement
-Status:       PASSED
-Time:         2026-11-30 14:51:47
-Thread:       main
-Tag: performance
