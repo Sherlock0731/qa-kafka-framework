@@ -1,9 +1,0 @@
-=== Test Execution Info ===
-
-Test Class:   tests.transactions.TransactionsTests
-Test Method:  testTransactionalSend
-Display Name: TC-040: Транзакционная отправка сообщений
-Status:       PASSED
-Time:         2026-12-07 14:41:38
-Thread:       main
-Tag: transactions
