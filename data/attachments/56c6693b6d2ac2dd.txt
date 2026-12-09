@@ -1,1 +1,0 @@
-Test Execution Time: 4783 ms (4 seconds)
