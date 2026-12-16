@@ -1,0 +1,9 @@
+=== Test Execution Info ===
+
+Test Class:   tests.transactions.TransactionsTests
+Test Method:  testTransactionTimeout
+Display Name: TC-046: Timeout транзакции
+Status:       PASSED
+Time:         2026-12-16 00:01:02
+Thread:       main
+Tag: transactions
