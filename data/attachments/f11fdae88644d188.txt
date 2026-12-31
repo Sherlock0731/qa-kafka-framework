@@ -1,0 +1,9 @@
+=== Test Execution Info ===
+
+Test Class:   tests.performance.PerformanceTests
+Test Method:  testProducerThroughput
+Display Name: TC-033: Producer throughput benchmark
+Status:       PASSED
+Time:         2026-12-31 11:56:48
+Thread:       main
+Tag: performance
