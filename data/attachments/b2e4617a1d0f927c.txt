@@ -1,0 +1,9 @@
+=== Test Execution Info ===
+
+Test Class:   tests.transactions.TransactionsTests
+Test Method:  testTransactionRollback
+Display Name: TC-042: Rollback транзакции
+Status:       PASSED
+Time:         2027-01-01 12:06:25
+Thread:       main
+Tag: transactions
