@@ -1,0 +1,10 @@
+=== Test Execution Info ===
+
+Test Class:   tests.offset.OffsetTests
+Test Method:  testOffsetResetStrategy
+Display Name: TC-019: Offset reset strategy
+Status:       PASSED
+Time:         2027-01-02 11:14:11
+Thread:       main
+Tag: offset
+Tag: critical
